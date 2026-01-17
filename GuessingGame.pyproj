@@ -2,7 +2,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <SchemaVersion>2.0</SchemaVersion>
-    <ProjectGuid>f410f326-adea-42d7-92a2-ac550f334146</ProjectGuid>
+    <ProjectGuid>e60ca23e-e3ff-43d7-bbfa-b9e41d29fb47</ProjectGuid>
     <ProjectHome>.</ProjectHome>
     <StartupFile>GuessingGame.py</StartupFile>
     <SearchPath>
